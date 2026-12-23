@@ -10,7 +10,7 @@ setuptools==84.0.0
 twine==6.2.0
 uvicorn==0.42.0 #
 toml==0.10.2 #
-ujson==5.13.0 #
+ujson==6.0.0 #
 websockets==16.0 #
 isort==9.0.1 #
 wheel==0.46.3 #
